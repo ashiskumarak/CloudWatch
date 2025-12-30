@@ -7,8 +7,9 @@ const account = process.env.CDK_DEFAULT_ACCOUNT;
 
 // EC2 instance IDs per region
 const ec2InstancesPerRegion: Record<string, string[]> = {
- 'ap-south-2': ['i-014370e284c3f36ad'],
- 'us-east-1': ['i-09f3a8c511341e599'],
+ 'ap-south-1': ['i-0f0b7535ac0f42e01'],//master
+//  'us-east-1': ['i-0102fb1c9f742dabc'],//dev default
+ 'us-west-2': ['i-0c453ec83c7a80005'] 
 };
 
 Object.entries(ec2InstancesPerRegion).forEach(([region, instanceIds]) => {
@@ -17,3 +18,4 @@ Object.entries(ec2InstancesPerRegion).forEach(([region, instanceIds]) => {
     ec2InstanceIds: instanceIds,
   });
 });
+
